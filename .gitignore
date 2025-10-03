@@ -1,0 +1,29 @@
+# .NET Core / ASP.NET Core
+AppEmpleoApi/bin/
+AppEmpleoApi/obj/
+
+# Visual Studio
+.vs/
+.vsidx
+*.user
+*.suo
+*.sln.docstates
+
+# NuGet
+*.nupkg
+packages/
+
+# Migraciones temporales (NO la carpeta Migrations)
+MigrationBackup/
+
+# Logs y temporales
+*.log
+*.tmp
+.DS_Store
+
+# Configs sensibles (commitea appsettings.json base, ignora locales)
+appsettings.*.json  # Ignora Development/Production, pero no el base
+!AppEmpleoApi/appsettings.json
+
+# Otros
+Thumbs.db
